@@ -31,5 +31,5 @@ This study examines whether upgrading provincially recognized intangible cultura
 
 ## Related pages
 
-- [Working papers](./index)
+- [Working papers](../working-papers/)
 - [Methods and analytical approaches](../methods/)
