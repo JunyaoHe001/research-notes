@@ -96,7 +96,8 @@ plugins:
   - source: "@quartz-community/latex"
     enabled: true
     options:
-      renderEngine: katex
+      # Self-contained SVG avoids loading a blocking CDN stylesheet on every page.
+      renderEngine: mathjax
     order: 80
 
   - source: "@quartz-community/quartz-fonts"
