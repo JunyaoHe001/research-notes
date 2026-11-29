@@ -6,7 +6,7 @@ authors:
   - He, J.
   - Ziogas, T.
   - Ballas, D.
-year-month: 2026-06
+year-month: 2026-11
 year: 2026
 publication-type: Journal article
 journal: Applied Spatial Analysis and Policy
@@ -26,7 +26,6 @@ aliases:
   - working-papers/cognitive-composition-regional-trajectories
 show-in-tag-network: true
 ---
-
 Panori, A., **He, J.**, Ziogas, T., & Ballas, D. (2026). Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions. *Applied Spatial Analysis and Policy*. **Accepted.**
 
 ## Abstract
