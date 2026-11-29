@@ -2,7 +2,8 @@
 configuration:
   pageTitle: Junyao's Research Notes
   pageTitleSuffix: " | Junyao He"
-  enableSPA: true
+  # Let the browser load each static page without waiting for the SPA router.
+  enableSPA: false
   enablePopovers: true
   analytics:
     provider: google
@@ -16,7 +17,8 @@ configuration:
     - site-settings
   theme:
     fontOrigin: googleFonts
-    cdnCaching: true
+    # Download fonts during the build so visitors do not wait for Google Fonts CSS.
+    cdnCaching: false
     typography:
       header: Libre Baskerville
       body: Source Serif 4
