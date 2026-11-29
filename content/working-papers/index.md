@@ -23,7 +23,6 @@ Current manuscripts and research in progress. Click any title for research tags 
 | --- | --- | --- |
 | 2026-08 | [When Projects Meet Platforms: Aestheticizing Industrial Heritage for Tourism in Urban China](../working-papers/when-projects-meet-platforms-aestheticizing-industrial-heritage-for-tourism-in-urban-china) | Under Review |
 | 2026-07 | [Institutionalizing AI in Urban Planning: Discursive AI Opportunity Structures in China](../working-papers/institutionalizing-ai-urban-planning) | Revised and Resubmitted |
-| 2026-06 | [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](../working-papers/cognitive-composition-regional-trajectories) | Revised and Resubmitted |
 | 2026-06 | [Toward a Discursive Algorithmic Opportunity Structure Framework: Governing Urban AI in Europe](../working-papers/discursive-algorithmic-opportunity-europe) | In Preparation |
 <!-- AUTO-GENERATED:WORKING-PAPERS:END -->
 

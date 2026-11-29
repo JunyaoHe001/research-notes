@@ -29,7 +29,7 @@ Related work in MOBI-TWIN examines the effects of spatial mobility on regional i
 - [Different Strokes for Different Folks: Remote Work, Heterogeneity, and Restructuring of Relocation Networks in the Netherlands](./publications/different-strokes-for-different-folks-remote-work-heterogeneity-and-restructuring-of-relocation-networks-in-the-netherlands) (*Applied Geography*, 2026)
 - [Moving, Staying, Returning: Global Mobility Networks and Individual Trajectories of Digital Nomads](./working-papers/digital-nomad-mobility) (Finalizing)
 - [MOBI-TWIN D3.4: The Effects of Spatial Mobility during Twin Transition on Regional Inequality and Sustainability in the Identified EU Regional Typologies](./publications/mobi-twin-d3-4-regional-inequality) (Research report, 2026)
-- [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./working-papers/cognitive-composition-regional-trajectories) (Revised and Resubmitted)
+- [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./publications/cognitive-composition-regional-trajectories) (*Applied Spatial Analysis and Policy*, 2026; Accepted)
 
 
 ## Remote work, job-home networks, and regional inequality

@@ -30,6 +30,7 @@ See the [Research page](./research) for fuller descriptions, [Projects](./projec
 - Guest Co-Editor for the 2027 *Society Register* Special Issue, [*Participatory Urban Governance Beyond Western Democracies: Motivations, Expressions, and Outcomes*](./activities/participatory-urban-governance-beyond-western-democracies).
 <!-- AUTO-GENERATED:HOME-HIGHLIGHTS:END -->
 
+- Accepted journal article (2026, *Applied Spatial Analysis and Policy*): [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./publications/cognitive-composition-regional-trajectories)
 - Journal article (2026, *Applied Geography*): [Different Strokes for Different Folks: Remote Work, Heterogeneity, and Restructuring of Relocation Networks in the Netherlands](./publications/different-strokes-for-different-folks-remote-work-heterogeneity-and-restructuring-of-relocation-networks-in-the-netherlands)
 - Journal article (2026, *Applied Spatial Analysis and Policy*): [Does Hybrid Work Decentralize Labor Markets? Evidence from Spain’s Job-Home Networks](./publications/does-hybrid-work-decentralize-labor-markets-evidence-from-spains-job-home-networks)
 - Revised & Resubmitted: [Teleworkability and the Evolution of Job-Home Networks after the COVID-19 Shock: Causal Evidence from the Netherlands](./working-papers/teleworkability-job-home-networks)
