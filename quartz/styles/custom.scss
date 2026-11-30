@@ -365,3 +365,110 @@ article > table {
 body[data-slug$="/index"] .page-listing {
   display: none;
 }
+
+// Research figures keep their original chart labels and a display-layer watermark.
+.research-figure {
+  margin: 1.8rem 0;
+
+  figcaption {
+    margin-top: 0.7rem;
+    color: var(--darkgray);
+    font-size: 0.88rem;
+    line-height: 1.6;
+  }
+}
+
+.research-figure-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  cursor: zoom-in;
+
+  &:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 4px;
+  }
+}
+
+.research-figure-canvas {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+.research-figure-watermark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  color: rgba(30, 57, 45, 0.28);
+  font: clamp(0.7rem, 1.6vw, 1.4rem) / 1.2 Arial, sans-serif;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  text-shadow: 0 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+body.research-figure-modal-open {
+  overflow: hidden;
+}
+
+.research-figure-dialog {
+  box-sizing: border-box;
+  width: 96vw;
+  max-width: 1800px;
+  height: 92vh;
+  max-height: 94vh;
+  padding: 1rem;
+  border: 1px solid var(--gray);
+  border-radius: 4px;
+  background: var(--light);
+  color: var(--dark);
+
+  &::backdrop {
+    background: rgba(12, 24, 19, 0.7);
+  }
+
+  .research-figure-dialog-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    font: 0.9rem / 1.4 ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .research-figure-dialog-controls button {
+    padding: 0.5rem 0.8rem;
+    border: 1px solid var(--gray);
+    border-radius: 3px;
+    background: var(--light);
+    color: var(--dark);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .research-figure-viewport {
+    height: calc(100% - 3.5rem);
+    overflow: auto;
+    background: #fff;
+  }
+
+  .research-figure-watermark {
+    font-size: 2rem;
+  }
+}
