@@ -20,9 +20,6 @@ tags:
   - job-home relation
   - causal inference
 ---
-**Status:** Ready for submission
-**Manuscript version:** 29 November 2026
-
 ## Research overview
 
 The expansion of remote work has brought renewed attention to people moving away from city centers. A residential move can, however, leave a worker's employment link to a city intact. We examine the employment relationships that connect home and work across urban and rural places, including the role of towns and suburbs.
@@ -103,6 +100,6 @@ The findings give a more selective picture of opportunity beyond cities. Towns a
 
 ## Publication note
 
-This page presents preliminary findings from an unpublished manuscript that is ready for submission. The analysis and interpretations may be revised before publication.
+This page presents preliminary findings from an unpublished manuscript. The analysis and interpretations may be revised before publication.
 
 © 2026 Junyao He and coauthors. All rights reserved.
