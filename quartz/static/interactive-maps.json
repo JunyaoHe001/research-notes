@@ -4,8 +4,8 @@
     "subtitle": "Amsterdam · Parking records and registration histories",
     "description": "Explore registered parking spaces and their recorded histories in Amsterdam. The atlas combines BGT parking-area histories, municipal parking records, aerial imagery, and administrative and postcode boundaries, with date filters and detailed source attributes.",
     "externalLink": "https://junyaohe001.github.io/amsterdam-parking-atlas/",
-    "screenshot": "/research-notes/static/interactive-maps/amsterdam-parking-atlas-cover.webp",
-    "imageAlt": "Aerial map of Amsterdam’s De Pijp area showing recorded and ended parking records as green and orange markers, with neighbourhood boundaries.",
+    "screenshot": "/research-notes/static/interactive-maps/amsterdam-parking-atlas-opening-cover.webp",
+    "imageAlt": "Amsterdam parking research demo opening view, showing the introduction card, aerial imagery, neighbourhood boundaries, and green and orange parking-record markers.",
     "displayOrder": 1,
     "showOnResearch": true
   },
