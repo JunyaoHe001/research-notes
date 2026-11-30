@@ -8,13 +8,15 @@ role: Reviewer
 event: Selected peer-review service
 journals:
   - npj Urban Sustainability
-  - Cities
+  - Computers, Environment and Urban Systems
   - Spatial Economic Analysis
   - Applied Spatial Analysis and Policy
-  - Global Challenges & Regional Science
+  - Cities
+  - Geoforum
+  - SAGE Open
   - Scientific Reports
   - Humanities and Social Sciences Communications
-  - Computational and Mathematical Organisation Theory
+  - Computational and Mathematical Organization Theory
   - Journal of Urban Management
 feature-on-home: false
 description: Selected peer-review service for journals in urban studies, spatial economics, regional science, sustainability, and computational social science.
@@ -26,23 +28,23 @@ show-in-tag-network: false
 
 Junyao He serves as a reviewer for journals spanning urban studies, spatial economics, regional science, sustainability, planning, and computational social science.
 
-**Since 2026**
+## Journal reviewing
 
-- *npj Urban Sustainability*
-- *Cities*
-- *Spatial Economic Analysis*
-- *Applied Spatial Analysis and Policy*
-- *Global Challenges & Regional Science*
+| Since | Journal | Publisher |
+| --- | --- | --- |
+| 2026 | *npj Urban Sustainability* | Springer Nature |
+| 2026 | *Computers, Environment and Urban Systems* | Elsevier |
+| 2026 | *Spatial Economic Analysis* | Taylor & Francis |
+| 2026 | *Applied Spatial Analysis and Policy* | Springer Nature |
+| 2026 | *Cities* | Elsevier |
+| 2026 | *Geoforum* | Elsevier |
+| 2026 | *SAGE Open* | SAGE |
+| 2025 | *Scientific Reports* | Springer Nature |
+| 2024 | *Humanities and Social Sciences Communications* | Springer Nature |
+| 2024 | *Computational and Mathematical Organization Theory* | Springer Nature |
+| 2023 | *Journal of Urban Management* | Elsevier |
 
-**Since 2025**
+## Editorial service
 
-- *Scientific Reports*
-
-**Since 2024**
-
-- *Humanities and Social Sciences Communications*
-- *Computational and Mathematical Organisation Theory*
-
-**Since 2023**
-
-- *Journal of Urban Management*
+- **Since 2026:** [Reviewing Editor (Social Sciences Sector), Springer Nature](./springer-nature-reviewing-editor).
+- **2026:** Guest Editor, *Society Register*, for [*Participatory Urban Governance Beyond Western Democracies: Motivations, Expressions, and Outcomes*](./participatory-urban-governance-beyond-western-democracies), a special issue planned for publication in 2027.

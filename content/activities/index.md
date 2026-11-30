@@ -10,8 +10,9 @@ This section records Junyao He's editorial and academic service, conference part
 
 | Period | Role | Service |
 | --- | --- | --- |
-| 2026 to 2027 | Guest Co-Editor | [Participatory Urban Governance Beyond Western Democracies: Motivations, Expressions, and Outcomes](../activities/participatory-urban-governance-beyond-western-democracies), Society Register Special Issue |
+| 2026 to 2027 | Guest Editor | [Participatory Urban Governance Beyond Western Democracies: Motivations, Expressions, and Outcomes](../activities/participatory-urban-governance-beyond-western-democracies), Society Register Special Issue |
 | Since 2023 | Reviewer | [Selected Journal Reviewing](../activities/selected-journal-reviewing), Selected peer-review service |
+| Since 2026 | Reviewing Editor (Social Sciences Sector) | [Reviewing Editor at Springer Nature](../activities/springer-nature-reviewing-editor), Springer Nature |
 
 ## Conferences and Presentations
 

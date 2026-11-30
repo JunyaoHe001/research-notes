@@ -27,7 +27,7 @@ See the [Research page](./research) for fuller descriptions, [Projects](./projec
 ## Recent highlights
 
 <!-- AUTO-GENERATED:HOME-HIGHLIGHTS:START -->
-- Guest Co-Editor for the 2027 *Society Register* Special Issue, [*Participatory Urban Governance Beyond Western Democracies: Motivations, Expressions, and Outcomes*](./activities/participatory-urban-governance-beyond-western-democracies).
+- Guest Editor for the 2027 *Society Register* Special Issue, [*Participatory Urban Governance Beyond Western Democracies: Motivations, Expressions, and Outcomes*](./activities/participatory-urban-governance-beyond-western-democracies).
 <!-- AUTO-GENERATED:HOME-HIGHLIGHTS:END -->
 
 - Accepted journal article (2026, *Applied Spatial Analysis and Policy*): [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./publications/cognitive-composition-regional-trajectories)
