@@ -15,7 +15,7 @@ description: A directed and demographically stratified analysis of how remote-wo
 tags:
   - remote-work
   - relocation-network
-  - iterative proportional fitting
+  - spatial-microsimulation
   - Poisson pseudo-maximum likelihood regression
   - heterogeneity
   - migration
@@ -38,29 +38,27 @@ We reconstruct relocation networks by age, nationality, marital status and sex, 
 
 ## Relocation networks across population groups
 
-The data cover 342 municipalities harmonized to 2024 boundaries. Aggregate origin-destination flows record how many people move between each pair of municipalities, while separate demographic margins describe the populations entering and leaving each place. We use three-dimensional iterative proportional fitting to reconstruct group-specific flows that satisfy these constraints. Age, nationality, marital status and sex are reconstructed separately, producing 13 analytical groups. The network reconstruction and descriptive comparisons cover 2014–2024; the outcome models use 2015–2024.
+Demographic network analysis and spatial microsimulation make differences between population groups visible within the same relocation system. We compare patterns by age, nationality, marital status and sex, asking which groups contribute to a place's attraction and where the aggregate picture conceals different experiences.
 
 <figure class="research-figure" data-research-figure>
 <button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: Dutch relocation networks reconstructed separately by age, marital status, nationality and sex">
 <span class="research-figure-canvas">
-<img src="../assets/nl-relocation/relocation-network-demographic-groups.jpg" alt="Dutch relocation networks reconstructed separately by age, marital status, nationality and sex" width="2072" height="1292" loading="lazy" decoding="async">
-<span class="research-figure-watermark" aria-hidden="true">He et al. · Applied Geography (2026)</span>
+<img src="../assets/nl-relocation/relocation-network-demographic-groups-preview.png" alt="Dutch relocation networks reconstructed separately by age, marital status, nationality and sex" width="2072" height="1333" loading="lazy" decoding="async">
 </span>
 </button>
-<figcaption>Relocation networks for 13 demographic groups. Circle size represents inflow share, line width represents bilateral-corridor share, and color indicates a municipality&#x27;s balance between incoming and outgoing flows. Arrowheads show the dominant direction of a corridor. These are reconstructed group networks, calibrated to observed aggregate flows and demographic margins. From the published article, Figure 1.</figcaption>
+<figcaption>Different population groups connect Dutch municipalities in different ways. Circle size indicates incoming relocation, color distinguishes the balance between arrivals and departures, and arrows identify the dominant direction of each corridor. The panels make geographical contrasts between groups visible. Adapted for this page from the article's Figure 1.</figcaption>
 </figure>
 
 The maps reveal differences that disappear when all residents are combined into one network. Age, nationality and marital status distinguish the geography of relocation more clearly than sex. These differences are present before the pandemic, providing the context for examining whose relocation patterns respond to the expansion of remote work.
 
 ## Destination responses and origin responses
 
-Municipal exposure combines fixed 2013–2014 industry shares with national industry-level growth in remote work beyond its pre-pandemic trend. We estimate Poisson pseudo-maximum likelihood models with high-dimensional fixed effects. Municipality-pair effects account for established bilateral relations. Origin-by-year effects in the destination model hold annual departures from each origin constant; destination-by-year effects serve the corresponding role in the origin model. Exposure-specific linear pre-trends provide the counterfactual against which later changes are assessed.
+We use Poisson pseudo-maximum likelihood estimation with high-dimensional fixed effects and event studies. The analysis treats attraction to a destination and departure from an origin as separate questions, while accounting for established connections and earlier trends. This makes it possible to distinguish a redirection of moves toward particular places from a general increase in departures.
 
 <figure class="research-figure" data-research-figure>
 <button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: Annual and average destination-side and origin-side responses to remote-work exposure">
 <span class="research-figure-canvas">
-<img src="../assets/nl-relocation/destination-origin-responses.jpg" alt="Annual and average destination-side and origin-side responses to remote-work exposure" width="1423" height="628" loading="lazy" decoding="async">
-<span class="research-figure-watermark" aria-hidden="true">He et al. · Applied Geography (2026)</span>
+<img src="../assets/nl-relocation/destination-origin-responses-preview.png" alt="Annual and average destination-side and origin-side responses to remote-work exposure" width="1423" height="662" loading="lazy" decoding="async">
 </span>
 </button>
 <figcaption>Trend-adjusted relocation responses per one standard deviation of municipal exposure. The left panel shows annual estimates; the right summarizes 2021–2024. The destination estimate averages +5.76%, with a 95% confidence interval of +3.09% to +8.49%. The origin estimate is −0.94%, with an interval of −3.93% to +2.14%. Uncertainty uses two-way clustering by origin and destination. From the published article, Figure 4.</figcaption>
@@ -75,8 +73,7 @@ We extend the destination model to the reconstructed demographic networks and es
 <figure class="research-figure" data-research-figure>
 <button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: Demographic differences in destination responses to remote-work exposure">
 <span class="research-figure-canvas">
-<img src="../assets/nl-relocation/demographic-destination-responses.jpg" alt="Demographic differences in destination responses to remote-work exposure" width="1421" height="1043" loading="lazy" decoding="async">
-<span class="research-figure-watermark" aria-hidden="true">He et al. · Applied Geography (2026)</span>
+<img src="../assets/nl-relocation/demographic-destination-responses-preview.png" alt="Demographic differences in destination responses to remote-work exposure" width="1421" height="1077" loading="lazy" decoding="async">
 </span>
 </button>
 <figcaption>Group responses are centered within each demographic dimension and expressed per one standard deviation of exposure. Points show deviations from the dimension&#x27;s average response, with 95% confidence intervals. Negative values indicate weaker relative participation in destination reallocation; they do not measure an absolute decline in a group&#x27;s migration. From the published article, Figure 6.</figcaption>
@@ -94,4 +91,6 @@ These results show how a common change in working arrangements can generate sele
 
 He, J., Ballas, D., Pan, X., & Yang, C. (2026). Different strokes for different folks: Remote work, heterogeneity, and restructuring of relocation networks in the Netherlands. *Applied Geography*, **196**, 104176. [DOI](https://doi.org/10.1016/j.apgeog.2026.104176).
 
-Figures are reproduced from the published article, © 2026 The Authors, under the [Creative Commons Attribution 4.0 license](https://creativecommons.org/licenses/by/4.0/). The original figures are unchanged; captions and surrounding explanations have been rewritten for this page.
+Figures come from the published article, © 2026 The Authors, under the [Creative Commons Attribution 4.0 license](https://creativecommons.org/licenses/by/4.0/). This web presentation adds visible watermarks and separately written explanations. The figures retain their published license.
+
+Website commentary © 2026 Junyao He. All rights reserved.

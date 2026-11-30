@@ -42,21 +42,20 @@ Less frequent attendance is associated with broader and less concentrated networ
 
 ## Following residence and employment connections
 
-We combine Spanish Ministry of Transport home-to-work mobility flows with recurrent mobility data from 2022–2024. The recurrence data distinguish six attendance bands over fourteen calendar days, from 1–2 days to all 14 days. Their composition is used to allocate each district-pair's observed home-to-work flow into six layers. The resulting score is an attendance-based proxy for hybrid-work intensity, constructed from aggregate flows. It does not identify individual workers' working-from-home arrangements.
+The comparison follows employment connections at different frequencies of workplace attendance. Less frequent attendance provides an indication of greater flexibility, while leaving individual working arrangements unobserved. Reading these connections in both directions distinguishes residents' employment opportunities from the geographical field on which employers draw.
 
-The analysis follows 3,743 active districts in each directional role across 35 valid months. It compares national layers, estimates within-district partial correlations with district and month fixed effects, and examines variation by urbanity and established network position. This allows residents' employment fields and employers' residential catchments to be examined separately.
+Directed network analysis describes the reach, variety and concentration of these relationships. Fixed-effects panel comparisons account for persistent district differences and shared monthly conditions. We then examine how the associations vary with settlement context and earlier network position. These methods describe systematic relationships; they do not establish the effect of an individual adopting hybrid work.
 
 <figure class="research-figure" data-research-figure>
 <button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: Spain&#x27;s job-home networks across six workplace-attendance bands" style="max-width:40rem;margin-inline:auto">
 <span class="research-figure-canvas">
-<img src="../assets/spain-job-home/attendance-network-layers.png" alt="Spain&#x27;s job-home networks across six workplace-attendance bands" width="1406" height="2118" loading="lazy" decoding="async">
-<span class="research-figure-watermark" aria-hidden="true">He &amp; Yang · Applied Spatial Analysis and Policy (2026)</span>
+<img src="../assets/spain-job-home/attendance-network-layers-preview.png" alt="Spain&#x27;s job-home networks across six workplace-attendance bands" width="1406" height="2152" loading="lazy" decoding="async">
 </span>
 </button>
-<figcaption>Job-home connections across the six attendance bands. Each map displays the strongest 25,000 external links, using a common geographic extent and line scale; widths represent shares of total flow within each layer. Lower recurrence corresponds to greater inferred hybrid-work intensity. The comparison describes different layers observed over the same period. From the published article, Figure 1.</figcaption>
+<figcaption>Six views of the job-home system, distinguished by workplace-attendance frequency. Line thickness represents the relative size of a connection within its layer. Lower recurrence indicates greater inferred flexibility. The maps compare attendance profiles rather than successive historical periods. Adapted for this page from the article's Figure 1.</figcaption>
 </figure>
 
-Madrid, Barcelona and other regional centers remain recognizable throughout the six maps. The differences concern the connections around those shared centers. Neighboring middle layers have closely related weighted backbones, while the least and most frequent attendance layers differ more substantially in the district pairs they connect.
+Madrid, Barcelona and other regional centers remain recognizable throughout the six maps. The differences concern the connections around those shared centers. The middle attendance bands share many of their strongest connections. The endpoints of the attendance spectrum are farther apart in the places they link.
 
 ## Wider connections across the attendance gradient
 
@@ -65,27 +64,25 @@ Across the national layers, the share of flow crossing district boundaries rises
 <figure class="research-figure" data-research-figure>
 <button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: National job-home network structure across the hybrid-work intensity gradient">
 <span class="research-figure-canvas">
-<img src="../assets/spain-job-home/national-network-structure.png" alt="National job-home network structure across the hybrid-work intensity gradient" width="1406" height="1028" loading="lazy" decoding="async">
-<span class="research-figure-watermark" aria-hidden="true">He &amp; Yang · Applied Spatial Analysis and Policy (2026)</span>
+<img src="../assets/spain-job-home/national-network-structure-preview.png" alt="National job-home network structure across the hybrid-work intensity gradient" width="1406" height="1062" loading="lazy" decoding="async">
 </span>
 </button>
-<figcaption>Four dimensions of the national network: interdistrict flow share, mean external distance, expected occupied links at a common flow scale, and concentration of flow across links. Labels identify attendance bands within fourteen days. All values use the period-aggregated Spain-only networks. From the published article, Figure 3.</figcaption>
+<figcaption>National comparisons of how much activity crosses district boundaries, how far external links reach, how many connections participate, and how concentrated those links are. Reading the four panels together distinguishes geographical reach from concentration. Adapted for this page from the article's Figure 3.</figcaption>
 </figure>
 
 Within districts, higher inferred hybrid-work intensity is also associated with greater partner coverage, partner diversity and external distance after accounting for stable district differences, common monthly conditions and external-flow volume. These associations are stronger on the employment side for all three outcomes. Flexible attendance is therefore connected to the geography of employers' recruitment as well as residents' access to jobs.
 
 ## Network reach and established centers
 
-The contextual models show that associations vary across the urban system. Partner diversity has a stronger association with hybrid-work intensity in more urban districts. On the residential side, the distance association is clearest in less urban districts. Existing network position adds a further distinction: weaker-position districts have steeper conditional associations, while stronger-position districts retain higher predicted network levels across much of the observed range.
+Settlement context changes the picture. The relationship with partner diversity is stronger in more urban places, while residents' connection distances vary more clearly with flexibility in less urban places. Earlier network position matters too: the estimated association rises more sharply for places with weaker starting positions, but established centers generally retain an advantage in the predicted outcomes.
 
 <figure class="research-figure" data-research-figure>
 <button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: Predicted district network outcomes by hybrid-work intensity and established network position">
 <span class="research-figure-canvas">
-<img src="../assets/spain-job-home/network-position-associations.jpg" alt="Predicted district network outcomes by hybrid-work intensity and established network position" width="1406" height="650" loading="lazy" decoding="async">
-<span class="research-figure-watermark" aria-hidden="true">He &amp; Yang · Applied Spatial Analysis and Policy (2026)</span>
+<img src="../assets/spain-job-home/network-position-associations-preview.png" alt="Predicted district network outcomes by hybrid-work intensity and established network position" width="1406" height="684" loading="lazy" decoding="async">
 </span>
 </button>
-<figcaption>Predicted partner coverage, diversity and mean external distance for residential and employment roles. Curves represent the 20th, 50th and 80th percentiles of established network position, holding urbanity at its mean. Shading gives pointwise 95% confidence intervals based on 100 km spatial-HAC covariance. Predictions are restricted to the observed intensity support for each position level. From the published article, Figure 6.</figcaption>
+<figcaption>Predicted connection coverage, partner diversity and external distance for the two place roles. The curves distinguish weaker, intermediate and stronger established positions. Shading indicates 95% confidence intervals; the displayed predictions stay within the observed range. Adapted for this page from the article's Figure 6.</figcaption>
 </figure>
 
 Broader connections can coexist with an enduring hierarchy of employment destinations. A stronger association for a less connected district does not establish that it has overtaken a major center. These observational comparisons show how spatial flexibility and network advantage are combined within the same system; they do not identify a causal effect of adopting hybrid work.
@@ -100,4 +97,6 @@ Broader connections can coexist with an enduring hierarchy of employment destina
 
 He, J., & Yang, C. (2026). Does hybrid work decentralize labor markets? Evidence from Spain's job-home networks. *Applied Spatial Analysis and Policy*, **19**, 271. [DOI](https://doi.org/10.1007/s12061-026-10044-9).
 
-Figures are reproduced from the published article. © The Author(s), under exclusive licence to Springer Nature B.V. 2026. Captions and surrounding explanations have been rewritten for this page. The linked article provides the full methods, results and supplementary analyses.
+Figures come from the published article. © The Author(s), under exclusive licence to Springer Nature B.V. 2026. This web presentation adds visible watermarks and separately written explanations. Publication rights remain as stated in the article.
+
+Website commentary © 2026 Junyao He. All rights reserved.
