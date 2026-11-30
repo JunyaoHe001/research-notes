@@ -4,8 +4,8 @@
     "subtitle": "Amsterdam · Parking records and registration histories",
     "description": "Explore registered parking spaces and their recorded histories in Amsterdam. The atlas combines BGT parking-area histories, municipal parking records, aerial imagery, and administrative and postcode boundaries, with date filters and detailed source attributes.",
     "externalLink": "https://junyaohe001.github.io/amsterdam-parking-atlas/",
-    "screenshot": "/research-notes/static/interactive-maps/amsterdam-parking-atlas.webp",
-    "imageAlt": "Amsterdam parking atlas showing recorded and ended parking-area footprints over aerial imagery, with boundary layers and registration-date controls.",
+    "screenshot": "/research-notes/static/interactive-maps/amsterdam-parking-atlas-1072.webp",
+    "imageAlt": "Close-up of parking-area polygons within Amsterdam postcode 1072 over aerial imagery, with postal boundaries and parking-record controls.",
     "displayOrder": 1,
     "showOnResearch": true
   },
