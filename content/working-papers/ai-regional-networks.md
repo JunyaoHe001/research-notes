@@ -40,6 +40,30 @@ Reports of AI activity reach well beyond a few familiar centers. The map also sh
 <figcaption>Figure 1. The geographical reach of AI-related reporting. Darker shades indicate more recorded activity, shown on a logarithmic scale. Gray areas are outside the mapped coverage or have unmatched boundaries; they should not be read as places without AI activity.</figcaption>
 </figure>
 
+## Cooperation and competition across regions
+
+The network views show how regions are connected within this uneven geography. Both extend across continents, while the enlarged views reveal the connections around prominent places in North America, Europe and East Asia. These maps help relate the international reach of each network to its regional concentrations.
+
+<figure class="research-figure" data-research-figure>
+<button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: Global AI cooperation network with regional views of North America, Europe and East Asia">
+<span class="research-figure-canvas">
+<img src="../assets/ai-regional-networks/global-cooperation-network-preview.webp" alt="Global AI cooperation network with regional views of North America, Europe and East Asia" width="3841" height="2240" loading="lazy" decoding="async">
+</span>
+</button>
+<figcaption>Figure 2. Global cooperation network. Blue dots locate regions, and their size indicates relative prominence within the cooperation network. Lines display selected interregional relationships. The three enlarged views show how dense regional connections sit within the wider international network.</figcaption>
+</figure>
+
+<figure class="research-figure" data-research-figure>
+<button type="button" class="research-figure-open" data-research-figure-open aria-label="Enlarge figure: Global AI competition network with regional views of North America, Europe and East Asia">
+<span class="research-figure-canvas">
+<img src="../assets/ai-regional-networks/global-competition-network-preview.webp" alt="Global AI competition network with regional views of North America, Europe and East Asia" width="3841" height="2240" loading="lazy" decoding="async">
+</span>
+</button>
+<figcaption>Figure 3. Global competition network. The orange view follows competition-related relationships across the same parts of the world. It also brings together long-distance links and prominent regional groupings. Dot sizes are scaled within this network separately from those in the cooperation view.</figcaption>
+</figure>
+
+An extensive geographical reach can coexist with uneven participation. The maps provide context for examining how much network activity is concentrated in a small set of regions and how connections vary with distance.
+
 ## Cooperation and competition are both concentrated
 
 A small group of regions accounts for a large share of recorded network activity, while many others have a much smaller presence. Cooperation and competition show similar levels of concentration. This makes participation in competitive relationships, alongside access to cooperation, relevant to the question of regional inequality.
@@ -50,7 +74,7 @@ A small group of regions accounts for a large share of recorded network activity
 <img src="../assets/ai-regional-networks/network-concentration-preview.png" alt="Concentration of cooperation, competition and innovation-related reporting across regions" width="3355" height="1362" loading="lazy" decoding="async">
 </span>
 </button>
-<figcaption>Figure 2. Two views of regional concentration. On the left, curves farther below the dashed line indicate greater inequality. On the right, regions are ranked by their share of recorded activity; the steep decline shows a few leaders followed by a long tail. The third series summarizes innovation-related reporting.</figcaption>
+<figcaption>Figure 4. Two views of regional concentration. On the left, curves farther below the dashed line indicate greater inequality. On the right, regions are ranked by their share of recorded activity; the steep decline shows a few leaders followed by a long tail. The third series summarizes innovation-related reporting.</figcaption>
 </figure>
 
 ## Long-distance links coexist with strong proximity
@@ -63,7 +87,7 @@ Both networks contain substantial connections over several thousand kilometers. 
 <img src="../assets/ai-regional-networks/geographic-distance-preview.png" alt="Cooperation and competition relationships across geographical distances" width="3940" height="1324" loading="lazy" decoding="async">
 </span>
 </button>
-<figcaption>Figure 3. Distance and interregional relationships. The left panel shows the distribution of recorded connection weights. The middle panel accounts for how many region pairs are possible at each distance; values above one indicate stronger connections than the network average per possible pair. The right panel shows the cumulative share as distance increases.</figcaption>
+<figcaption>Figure 5. Distance and interregional relationships. The left panel shows the distribution of recorded connection weights. The middle panel accounts for how many region pairs are possible at each distance; values above one indicate stronger connections than the network average per possible pair. The right panel shows the cumulative share as distance increases.</figcaption>
 </figure>
 
 ## Both relationships carry information about innovation
@@ -76,7 +100,7 @@ AI patenting tends to be higher where cooperation and competition ties are more 
 <img src="../assets/ai-regional-networks/networks-and-innovation-preview.png" alt="Associations between regional network relationships and AI patenting in the United States and EU27" width="3910" height="1463" loading="lazy" decoding="async">
 </span>
 </button>
-<figcaption>Figure 4. Positive associations in both settings. Dots show correlations and horizontal bars show 95% confidence intervals. Blue and purple distinguish two ways of measuring correlation. Network strength summarizes the weight of a region's connections, while degree counts its connected regions. These are descriptive associations and do not establish that either relationship causes innovation.</figcaption>
+<figcaption>Figure 6. Positive associations in both settings. Dots show correlations and horizontal bars show 95% confidence intervals. Blue and purple distinguish two ways of measuring correlation. Network strength summarizes the weight of a region's connections, while degree counts its connected regions. These are descriptive associations and do not establish that either relationship causes innovation.</figcaption>
 </figure>
 
 We also examine whether these relationships help predict regional innovation. In the main comparisons, considering cooperation and competition together gives the lowest prediction error and the strongest agreement with the observed ranking of regions in both settings. Either network alone does not consistently improve every benchmark. The joint result suggests that the two relationships contain complementary information about regional innovation.
