@@ -24,6 +24,8 @@ show-in-tag-network: true
 volume: "196"
 article-number: "104176"
 authorship: lead-authored
+feature-on-home: true
+home-highlight-order: 20
 ---
 
 Published in *Applied Geography*, **196**, article **104176** (2026).

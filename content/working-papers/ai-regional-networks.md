@@ -20,6 +20,9 @@ tags:
 show-in-graph: true
 show-in-tag-network: true
 authorship: automatic
+feature-on-home: true
+home-highlight-order: 70
+home-highlight-note: Abstract accepted
 ---
 ## Research overview
 

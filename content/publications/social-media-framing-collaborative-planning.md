@@ -17,6 +17,8 @@ tags:
   - collaborative-planning
   - social-media
   - framing
+feature-on-home: true
+home-highlight-order: 100
 ---
 
 ## Abstract

@@ -14,6 +14,8 @@ tags:
   - thesis
   - network-power
   - collaborative-planning
+feature-on-home: true
+home-highlight-order: 90
 ---
 
 ## Abstract

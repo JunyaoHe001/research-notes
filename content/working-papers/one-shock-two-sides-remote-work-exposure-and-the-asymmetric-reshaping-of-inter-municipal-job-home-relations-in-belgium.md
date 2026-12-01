@@ -19,6 +19,8 @@ tags:
   - donut-effect
   - job-home relation
   - causal inference
+feature-on-home: true
+home-highlight-order: 50
 ---
 ## Research overview
 

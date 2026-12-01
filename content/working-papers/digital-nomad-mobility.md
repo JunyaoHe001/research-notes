@@ -22,6 +22,8 @@ tags:
   - individual-trajectories
 aliases:
   - projects/digital-nomad-mobility
+feature-on-home: true
+home-highlight-order: 60
 ---
 
 ## Summary

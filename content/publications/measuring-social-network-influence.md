@@ -18,6 +18,8 @@ tags:
   - network-power
   - collaborative-planning
   - social-network-analysis
+feature-on-home: true
+home-highlight-order: 120
 ---
 
 ## Abstract

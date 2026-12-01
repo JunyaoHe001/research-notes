@@ -197,19 +197,46 @@ function compareDatedItems(existingOrder) {
   }
 }
 
-function compareHomeHighlights(a, b) {
-  const aOrder = Number(a.data["home-highlight-order"])
-  const bOrder = Number(b.data["home-highlight-order"])
-  const aHasOrder = Number.isFinite(aOrder)
-  const bHasOrder = Number.isFinite(bOrder)
+function homeHighlightDate(data, collection) {
+  const values = collection === "activities"
+    ? [data.date, data["year-month"], data.year]
+    : [data["year-month"], data.date, data.year]
 
+  for (const raw of values) {
+    const value = raw instanceof Date ? raw.toISOString().slice(0, 10) : String(raw ?? "").trim()
+    const match = value.match(/^(\d{4})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?(?:T.*)?$/)
+    if (!match) continue
+    const year = Number(match[1])
+    const month = Number(match[2] ?? 1)
+    const day = Number(match[3] ?? 1)
+    const sortValue = Date.UTC(year, month - 1, day)
+    const parsed = new Date(sortValue)
+    if (parsed.getUTCFullYear() !== year || parsed.getUTCMonth() !== month - 1 || parsed.getUTCDate() !== day) continue
+    const datetime = value.slice(0, match[3] ? 10 : match[2] ? 7 : 4)
+    return { datetime, display: datetime.slice(0, 7), sortValue }
+  }
+
+  return { datetime: "", display: "Date not set", sortValue: 0 }
+}
+
+function compareHomeHighlights(a, b) {
+  const difference = homeHighlightDate(b.data, b.collection).sortValue - homeHighlightDate(a.data, a.collection).sortValue
+  if (difference !== 0) return difference
+
+  const hasOrder = (item) => item.data["home-highlight-order"] !== undefined
+    && item.data["home-highlight-order"] !== null
+    && String(item.data["home-highlight-order"]).trim() !== ""
+    && Number.isFinite(Number(item.data["home-highlight-order"]))
+  const aHasOrder = hasOrder(a)
+  const bHasOrder = hasOrder(b)
   if (aHasOrder || bHasOrder) {
     if (!aHasOrder) return 1
     if (!bHasOrder) return -1
-    if (aOrder !== bOrder) return aOrder - bOrder
+    const orderDifference = Number(a.data["home-highlight-order"]) - Number(b.data["home-highlight-order"])
+    if (orderDifference !== 0) return orderDifference
   }
 
-  return dateSortValue(b.data) - dateSortValue(a.data)
+  return a.title.localeCompare(b.title, "en", { sensitivity: "base" })
 }
 
 function replaceManagedBlock(source, markers, generatedContent, filePath) {
@@ -284,28 +311,60 @@ function joinContext(...values) {
     .join(", ")
 }
 
-function formatHomeHighlight(text) {
+function formatHomeHighlight(text, date) {
   const linkIndex = text.search(/\[[^\]\n]+\]\(/)
-  if (linkIndex <= 0 || text.includes('class="highlight-meta"')) return `- ${text}`
+  let label = ""
+  let body = text
+  if (linkIndex > 0) {
+    label = text.slice(0, linkIndex).trim().replace(/[,:]$/, "")
+    body = text.slice(linkIndex)
+  }
+  const time = date.datetime
+    ? '<time class="highlight-date" datetime="' + date.datetime + '">' + date.display + "</time>"
+    : date.display
+  const metadata = time + (label ? " · " + label : "")
+  return '- <span class="highlight-meta">' + metadata + "</span> " + body
+}
 
-  const label = text.slice(0, linkIndex).trim().replace(/[,:]$/, "")
-  return `- <span class="highlight-meta">${label}</span> ${text.slice(linkIndex)}`
+function homeHighlightText(item) {
+  const data = item.data
+  const custom = String(data["home-highlight-text"] ?? "").trim()
+  if (custom) return custom
+  const link = "./" + item.collection + "/" + item.slug
+  const year = homeHighlightDate(data, item.collection).display.slice(0, 4)
+  const status = String(data.status ?? "").trim()
+  let label
+
+  if (item.collection === "activities") {
+    label = String(data.role ?? data["activity-type"] ?? "Academic activity").trim()
+  } else if (item.collection === "working-papers") {
+    const labels = {
+      "Finalizing": "Finalizing manuscript",
+      "Ready for submission": "Manuscript ready for submission",
+      "Revised and Resubmitted": "Revised & Resubmitted",
+    }
+    label = labels[status] ?? (status || "Working paper")
+  } else {
+    const type = String(data["publication-type"] ?? "").toLowerCase()
+    if (type.includes("thesis")) label = "PhD thesis (" + year + ")"
+    else if (type.includes("report")) label = "Report (" + year + ")"
+    else {
+      label = (/^accepted/i.test(status) ? "Accepted journal article" : "Journal article")
+      const journal = String(data.journal ?? "").trim()
+      label += " (" + year + (journal ? ", *" + journal + "*" : "") + ")"
+    }
+  }
+
+  const note = String(data["home-highlight-note"] ?? "").trim()
+  if (note) label += " (" + note + ")"
+  return label + ": [" + item.title + "](" + link + ")"
 }
 
 function renderHomeHighlights(items) {
   const featured = items.filter((item) => item.data["feature-on-home"] === true)
   featured.sort(compareHomeHighlights)
-
-  if (featured.length === 0) return "- No featured activity is currently listed."
-
-  return featured
-    .map((item) => {
-      const custom = String(item.data["home-highlight-text"] ?? "").trim()
-      if (custom) return formatHomeHighlight(custom)
-      const role = String(item.data.role ?? "Academic activity").trim()
-      return formatHomeHighlight(`${role}: [${item.title}](${homeActivityLink(item.slug)})`)
-    })
-    .join("\n")
+  if (featured.length === 0) return "- No recent highlight is currently listed."
+  return featured.map((item) => formatHomeHighlight(homeHighlightText(item), homeHighlightDate(item.data, item.collection))).join("\n")
 }
 
 function renderPublicationTable(items) {
@@ -493,8 +552,11 @@ async function main() {
 
   if (
     await updateManagedIndex("index.md", MARKERS.homeHighlights, async () => {
-      const items = await loadCollection("activities")
-      return renderHomeHighlights(items)
+      const collections = ["activities", "publications", "working-papers"]
+      const entries = await Promise.all(collections.map(async (collection) =>
+        (await loadCollection(collection)).map((item) => ({ ...item, collection })),
+      ))
+      return renderHomeHighlights(entries.flat())
     })
   ) changedFiles.push("content/index.md")
 

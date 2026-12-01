@@ -28,6 +28,8 @@ show-in-tag-network: true
 authorship: lead-authored
 aliases:
   - working-papers/the-uneven-spatial-flexibility-of-hybrid-work-evidence-from-spains-job-home-networks
+feature-on-home: true
+home-highlight-order: 30
 ---
 
 Published in *Applied Spatial Analysis and Policy*, **19**, article **271**. Published online: **21 October 2026**.

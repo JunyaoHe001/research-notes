@@ -514,6 +514,13 @@ body[data-slug="index"] article {
         padding: 0;
       }
 
+      .highlight-date {
+        color: var(--secondary);
+        font-weight: 650;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+
       .highlight-meta {
         display: block;
         margin-bottom: 0.12rem;

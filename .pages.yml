@@ -179,6 +179,12 @@ content:
             required: true
             options:
               values: [Journal article, Book chapter, Doctoral thesis, Deliverable report]
+          - name: status
+            label: Publication Status
+            type: select
+            description: Optional. Accepted items are labelled as accepted on the homepage.
+            options:
+              values: [Published, Accepted, Accepted / Waiting for publishing]
           - { name: journal, label: Journal, type: string }
           - { name: publisher, label: Publisher, type: string }
           - { name: book, label: Book, type: string }
@@ -196,6 +202,19 @@ content:
             label: Include Tags in Tag Network
             type: boolean
             default: true
+          - name: feature-on-home
+            label: Feature in Recent Highlights
+            type: boolean
+            default: false
+            description: Show this entry on the homepage timeline, ordered by Year–Month.
+          - name: home-highlight-order
+            label: Highlight Tie-break Order
+            type: number
+            description: Optional. Used only when two highlighted entries have the same date; lower values appear first.
+          - name: home-highlight-note
+            label: Highlight Note
+            type: string
+            description: Optional short note, for example Abstract accepted.
           - name: body
             label: Abstract and Page Content
             type: code
@@ -274,6 +293,19 @@ content:
             label: Include Tags in Tag Network
             type: boolean
             default: true
+          - name: feature-on-home
+            label: Feature in Recent Highlights
+            type: boolean
+            default: false
+            description: Show this entry on the homepage timeline, ordered by Year–Month.
+          - name: home-highlight-order
+            label: Highlight Tie-break Order
+            type: number
+            description: Optional. Used only when two highlighted entries have the same date; lower values appear first.
+          - name: home-highlight-note
+            label: Highlight Note
+            type: string
+            description: Optional short note, for example Abstract accepted.
           - name: body
             label: Public Summary and Related Pages
             type: code
@@ -310,6 +342,7 @@ content:
             type: date
             default: ""
             options: { format: yyyy-MM-dd }
+            description: Actual event or appointment start date. This date controls homepage timeline order, even when the publication year is later.
           - { name: period, label: Period, type: string }
           - name: activity-section
             label: Overview Section
@@ -345,11 +378,14 @@ content:
             label: Feature in Recent Highlights
             type: boolean
             default: false
-          - { name: home-highlight-order, label: Home Highlight Order, type: number }
+          - name: home-highlight-order
+            label: Highlight Tie-break Order
+            type: number
+            description: Optional. Used only when two highlighted entries have the same date; lower values appear first.
           - name: home-highlight-text
             label: Home Highlight Text
             type: text
-            description: Markdown is supported. This text appears as one bullet under Recent highlights.
+            description: Optional Markdown wording for the homepage update. The timeline adds the month from Date and sorts it automatically.
           - { name: description, label: Description, type: text }
           - { name: tags, label: Tags, type: string, list: true }
           - name: show-in-tag-network

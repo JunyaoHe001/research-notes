@@ -25,6 +25,8 @@ tags:
 aliases:
   - working-papers/cognitive-composition-regional-trajectories
 show-in-tag-network: true
+feature-on-home: true
+home-highlight-order: 10
 ---
 Panori, A., **He, J.**, Ziogas, T., & Ballas, D. (2026). Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions. *Applied Spatial Analysis and Policy*. **Accepted.**
 

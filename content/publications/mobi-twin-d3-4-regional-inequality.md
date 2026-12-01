@@ -20,6 +20,8 @@ tags:
   - regional-inequality
 authorship: automatic
 show-in-tag-network: true
+feature-on-home: true
+home-highlight-order: 80
 ---
 ## Abstract
 

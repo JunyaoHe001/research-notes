@@ -18,6 +18,8 @@ tags:
   - digital-planning
   - informal-participation
   - social-media
+feature-on-home: true
+home-highlight-order: 110
 ---
 
 ## Abstract
