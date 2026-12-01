@@ -1,26 +1,40 @@
 ---
 title: Junyao He
-description: Economic geographer and computational social scientist working on complex networks, spatial mobility, regional inequality, and digital transition.
+description: Economic geographer and computational social scientist studying urban and regional economies, mobility, complex networks, and digital transitions.
 ---
 
 <figure class="home-portrait">
   <img src="./junyao-he.jpg" alt="Portrait of Junyao He" width="537" height="631" loading="eager" />
 </figure>
 
-Junyao He is an urban researcher, computational social scientist, and economic geographer. His research uses **complex networks, spatial econometrics, agent-based modeling, and GeoAI** to study how digitalisation and AI reshape urban and regional system, covering human mobility, labour markets, and migration. He is particularly interested in the social inequalities, demographic heterogeneity, and social sustainability in these transitions.
+Junyao He is an economic geographer, computational social scientist, and urban researcher. His research uses **complex networks, spatial econometrics, agent-based modeling, and GeoAI** to study how digitalisation and AI reshape urban and regional systems, including mobility, labour markets, and migration. He is particularly interested in social inequalities, demographic heterogeneity, and sustainability in these transitions. His work connects four empirical fields: urban studies; mobility and migration; urban and regional economics; and computational social science.
 
-His work connects four empirical fields: urban studies; mobility and migration; economic geography; and computational social science. His methodological work is mix-methods. He works with on-site evidence from interviews and workshops. He is also the expert in complex network analysis, spatial econometrics, causal inference, agent-based modelling, interpretable machine learning, and large-scale text analysis.
-
-Junyao He completed a PhD in Human Geography and Spatial Planning at Utrecht University. He holds an MSc in Urban Design and International Planning from the University of Manchester and a BSc in Human Geography and Urban and Rural Planning from Southwest University. Junyao has accumulated nearly four years of experience in the consulting industry and has led large-scale consulting projects for both the public and private sectors, primarily related to urban analytics and urban policy.
+Junyao He completed a PhD in Human Geography and Spatial Planning at Utrecht University. He holds an MSc in Urban Design and International Planning from the University of Manchester and a BSc in Human Geography and Urban and Rural Planning from Southwest University. He also has nearly four years of consulting experience and has led large-scale urban analytics and policy projects for public and private sector clients.
 
 ## Current research
 
 Junyao He's current research is organised around two connected programmes:
 
-- **Remote work and spatial reconfiguration:** Remote and hybrid work alter job home networks, residential relocation, labour market reach, housing pressures, and uneven regional development. See [Research](./research#remote-work-job-home-networks-and-regional-inequality), the [Netherlands job home network research](./working-papers/teleworkability-job-home-networks), the [Belgium job home network research](./working-papers/one-shock-two-sides-remote-work-exposure-and-the-asymmetric-reshaping-of-inter-municipal-job-home-relations-in-belgium), and the [Spain hybrid-work network research](./publications/does-hybrid-work-decentralize-labor-markets-evidence-from-spains-job-home-networks).
-- **Mobility networks and regional inequality:** Migration, relocation, and digitally enabled mobility connect cities and regions while redistributing opportunity. This includes [digital nomad mobility and individual trajectories](./working-papers/digital-nomad-mobility) and heterogeneous [Dutch migration networks](./publications/different-strokes-for-different-folks-remote-work-heterogeneity-and-restructuring-of-relocation-networks-in-the-netherlands).
+- **Urban, regional, and network economics:** He studies how digital technologies and institutional change reorganise labour markets, innovation, and economic connections between cities and regions. His work examines the spatial consequences of remote and hybrid work, the relationships between AI cooperation, competition, and regional innovation, and the effects of cultural heritage recognition on local employment. A common question is how these changes redistribute economic opportunities across places and populations.
 
-An established research line examines **digital planning, platform governance, and networked power**, extending his doctoral work on social media participation and inequalities in collaborative planning. An emerging direction focuses **AI, innovation, and regional networks** through large scale news text and graph based methods.
+  Representative work:
+
+  - [Remote work and Dutch job-home networks](./working-papers/teleworkability-job-home-networks) (Revised & Resubmitted).
+  - [Hybrid work and labour market decentralisation in Spain](./publications/does-hybrid-work-decentralize-labor-markets-evidence-from-spains-job-home-networks) (*Applied Spatial Analysis and Policy*, 2026).
+  - [The Other Side of the Donut: Belgium's job-home network](./working-papers/one-shock-two-sides-remote-work-exposure-and-the-asymmetric-reshaping-of-inter-municipal-job-home-relations-in-belgium) (Ready for submission).
+  - [AI cooperation, competition, and regional innovation](./working-papers/ai-regional-networks) (Finalizing).
+  - [Heritage recognition and sectoral employment in China](./working-papers/intangible-cultural-heritage-upgrading-sectoral-employment-china) (Finalizing).
+
+- **Mobility and complex urban systems:** He treats cities and regions as interconnected systems shaped by residential relocation, migration, and employment connections. His research links mobility networks with individual trajectories to examine destination choice, demographic heterogeneity, and unequal access to urban opportunities. Agent-based modelling and spatial microsimulation support studies of regional adjustment to digital and green transitions, including how population composition relates to different development pathways.
+
+  Representative work:
+
+  - [Remote work and Dutch relocation networks](./publications/different-strokes-for-different-folks-remote-work-heterogeneity-and-restructuring-of-relocation-networks-in-the-netherlands) (*Applied Geography*, 2026).
+  - [Digital nomad mobility and individual trajectories](./working-papers/digital-nomad-mobility) (Finalizing).
+  - [Cognitive composition and regional development trajectories](./publications/cognitive-composition-regional-trajectories) (*Applied Spatial Analysis and Policy*, Accepted).
+  - [Mobility, regional inequality, and sustainability under twin transitions](./publications/mobi-twin-d3-4-regional-inequality) (MOBI-TWIN D3.4 report, 2026).
+
+His established work on [digital planning, platform governance, and networked power](./research#digital-planning-platform-governance-and-networked-power) examines participation and inequality in urban governance.
 
 See the [Research page](./research) for fuller descriptions, [Projects](./projects/) for principal doctoral and postdoctoral projects, [Publications](./publications/) for published work, [Working Papers](./working-papers/) for current manuscripts, [Activities](./activities/) for editorial service, academic service, blogs, talks, and conferences, and [Teaching](./teaching/) for courses and supervision.
 
