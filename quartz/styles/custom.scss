@@ -472,3 +472,77 @@ body.research-figure-modal-open {
     font-size: 2rem;
   }
 }
+
+// Recent highlights remain ordinary CMS-managed lists, styled as one compact timeline.
+body[data-slug="index"] article {
+  #recent-highlights + ul,
+  #recent-highlights + ul + ul {
+    list-style: none;
+    margin: 0 0 0 0.3rem;
+    padding: 0 0 0 1.15rem;
+    border-inline-start: 1px solid var(--lightgray);
+
+    > li {
+      position: relative;
+      margin: 0;
+      padding: 0.18rem 0 0.72rem 0.12rem;
+      font-size: 0.91rem;
+      line-height: 1.42;
+      overflow-wrap: anywhere;
+
+      &::before {
+        position: absolute;
+        inset-inline-start: -1.43rem;
+        top: 0.42rem;
+        width: 0.48rem;
+        height: 0.48rem;
+        box-sizing: border-box;
+        border: 1px solid var(--secondary);
+        border-radius: 50%;
+        background: var(--light);
+        content: "";
+      }
+
+      > p {
+        margin: 0;
+        line-height: inherit;
+      }
+
+      a {
+        font-weight: 550;
+        background: transparent;
+        padding: 0;
+      }
+
+      .highlight-meta {
+        display: block;
+        margin-bottom: 0.12rem;
+        color: var(--darkgray);
+        font: 0.76rem / 1.35 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+    }
+  }
+
+  #recent-highlights + ul {
+    margin-top: 0.9rem;
+  }
+
+  #recent-highlights + ul + ul > li:last-child {
+    padding-bottom: 0.1rem;
+  }
+
+  @media all and ($mobile) {
+    #recent-highlights + ul,
+    #recent-highlights + ul + ul {
+      padding-inline-start: 0.95rem;
+
+      > li {
+        font-size: 0.88rem;
+
+        &::before {
+          inset-inline-start: -1.23rem;
+        }
+      }
+    }
+  }
+}

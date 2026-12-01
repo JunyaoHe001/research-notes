@@ -284,6 +284,14 @@ function joinContext(...values) {
     .join(", ")
 }
 
+function formatHomeHighlight(text) {
+  const linkIndex = text.search(/\[[^\]\n]+\]\(/)
+  if (linkIndex <= 0 || text.includes('class="highlight-meta"')) return `- ${text}`
+
+  const label = text.slice(0, linkIndex).trim().replace(/[,:]$/, "")
+  return `- <span class="highlight-meta">${label}</span> ${text.slice(linkIndex)}`
+}
+
 function renderHomeHighlights(items) {
   const featured = items.filter((item) => item.data["feature-on-home"] === true)
   featured.sort(compareHomeHighlights)
@@ -293,9 +301,9 @@ function renderHomeHighlights(items) {
   return featured
     .map((item) => {
       const custom = String(item.data["home-highlight-text"] ?? "").trim()
-      if (custom) return `- ${custom}`
+      if (custom) return formatHomeHighlight(custom)
       const role = String(item.data.role ?? "Academic activity").trim()
-      return `- ${role}: [${item.title}](${homeActivityLink(item.slug)})`
+      return formatHomeHighlight(`${role}: [${item.title}](${homeActivityLink(item.slug)})`)
     })
     .join("\n")
 }
