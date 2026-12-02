@@ -11,7 +11,7 @@ authors:
   - Ziogas, T.
   - Ballas, D.
 authorship: co-authored
-year-month: 2026-11
+year-month: 2026-12
 publication-type: Journal article
 status: Published
 journal: Applied Spatial Analysis and Policy
