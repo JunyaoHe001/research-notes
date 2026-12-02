@@ -1,13 +1,14 @@
 ---
-title: "MOBI-TWIN D3.4: The Effects of Spatial Mobility during Twin Transition
-  on Regional Inequality and Sustainability in the Identified EU Regional
-  Typologies"
+title: >-
+  The Effects of Spatial Mobility during Twin Transition on Regional Inequality
+  and Sustainability in the Identified EU Regional Typologies
 authors:
   - He, J.
   - Ziogas, T.
   - Zhang, J.
   - Jager, W.
   - Ballas, D.
+authorship: automatic
 year-month: 2026-02
 publication-type: Deliverable report
 publisher: MOBI-TWIN
@@ -18,7 +19,6 @@ tags:
   - report
   - mobi-twin
   - regional-inequality
-authorship: automatic
 show-in-tag-network: true
 feature-on-home: true
 home-highlight-order: 80
