@@ -332,32 +332,28 @@ article:has(> .home-portrait) > h2:first-of-type {
   }
 }
 
-// Keep academic index tables readable and prevent date and status columns from drifting.
-article > table {
-  width: 100%;
-  font-size: 0.92rem;
-  line-height: 1.48;
+// Match the overview pages to the compact reading scale of the home page.
+body:is(
+  [data-slug="publications/index"],
+  [data-slug="working-papers/index"],
+  [data-slug="teaching/index"],
+  [data-slug="projects/index"],
+  [data-slug="activities/index"]
+) article {
+  font-size: 0.95rem;
 
-  th,
-  td {
-    vertical-align: top;
-    overflow-wrap: anywhere;
+  h3 {
+    font-size: 1.05rem;
   }
 
-  th {
-    font-weight: 650;
-    letter-spacing: 0.01em;
-  }
+  // Quartz wraps Markdown tables, so size the rendered table and its cells.
+  table {
+    font-size: 0.92rem;
 
-  th:first-child,
-  td:first-child {
-    width: 6.5rem;
-    white-space: nowrap;
-  }
-
-  th:last-child,
-  td:last-child {
-    min-width: 8rem;
+    th,
+    td {
+      line-height: 1.6;
+    }
   }
 }
 
