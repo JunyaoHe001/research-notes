@@ -14,12 +14,12 @@ journals:
   - Cities
   - Applied Spatial Analysis and Policy
   - Geoforum
-  - Digital Geography and Society
   - Journal of Urban Management
   - Humanities and Social Sciences Communications
   - SAGE Open
   - Scientific Reports
   - Computational and Mathematical Organization Theory
+  - Digital Geography and Society
 feature-on-home: false
 description: >-
   Selected peer-review service for journals in urban studies, spatial economics,
