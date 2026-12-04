@@ -1,23 +1,27 @@
 ---
-title: "From Interaction Networks to Interpretive Samples: Networked Discourse
-  Analysis for Digital Social Research"
+title: >-
+  From Interaction Networks to Interpretive Samples: Networked Discourse
+  Analysis for Digital Social Research
 authors:
   - He, J.
   - Lin, Y.
   - Hooimeijer, P.
   - Monstadt, J.
+authorship: lead-authored
 year-month: 2026-06
 publication-type: Working paper
 status: Under Review
 research-line: Digital methods, networked discourse, and computational social science
-description: A framework integrating network analysis and discourse analysis to
-  study networked power and discursive influence in digital data.
+description: >-
+  A framework integrating network analysis and discourse analysis to study
+  networked power and discursive influence in digital data.
 tags:
   - working-paper
   - network-analysis
   - discourse-analysis
   - digital-methods
 show-in-tag-network: true
+feature-on-home: false
 ---
 ## Abstract
 
