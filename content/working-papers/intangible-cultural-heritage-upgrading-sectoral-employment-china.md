@@ -1,15 +1,21 @@
 ---
-title: "From provincial to national recognition: Intangible cultural heritage upgrading and sectoral employment in China"
+role: Corresponding author
+show-in-graph: true
+title: >-
+  From provincial to national recognition: Intangible cultural heritage
+  upgrading and sectoral employment in China
 authors:
   - Yang, C.
   - He, J.
+authorship: lead-authored
 year-month: 2026-11
 publication-type: Working paper
-status: Finalizing
-authorship: lead-authored
-role: Corresponding author
+status: Ready for submission
 research-line: Heritage policy, local development, and sectoral employment
-description: Uses a quasi-experimental difference-in-differences (DID) design to examine how advancement within China's intangible cultural heritage recognition hierarchy affects sectoral employment and local development.
+description: >-
+  Uses a quasi-experimental difference-in-differences (DID) design to examine
+  how advancement within China's intangible cultural heritage recognition
+  hierarchy affects sectoral employment and local development.
 tags:
   - working-paper
   - intangible-cultural-heritage
@@ -19,10 +25,9 @@ tags:
   - economic-geography
   - difference-in-differences
   - china
-show-in-graph: true
 show-in-tag-network: true
+feature-on-home: false
 ---
-
 Yang, C., & **He, J.** (corresponding author).
 
 ## Research summary
