@@ -1,25 +1,27 @@
 ---
-title: "Measuring Global AI Cooperation, Competition and Innovation through News
-  Text: A Graph-based Approach"
+show-in-graph: true
+title: >-
+  Measuring Global AI Cooperation, Competition and Innovation through News Text:
+  A Graph-based Approach
 authors:
   - He, J.
   - Wang, T.
   - Li, Z.
-year-month: 2026-11
+authorship: automatic
+year-month: 2026-12
 publication-type: Working paper
 status: Finalizing
 research-line: AI, innovation, and computational economic geography
-description: How cooperation and competition connect the uneven geography of AI
-  innovation. Selected findings from a global study of regional networks.
+description: >-
+  How cooperation and competition connect the uneven geography of AI innovation.
+  Selected findings from a global study of regional networks.
 tags:
   - working-paper
   - artificial-intelligence
   - economic-geography
   - news-text
   - Graph-based
-show-in-graph: true
 show-in-tag-network: true
-authorship: automatic
 feature-on-home: true
 home-highlight-order: 70
 home-highlight-note: Abstract accepted
