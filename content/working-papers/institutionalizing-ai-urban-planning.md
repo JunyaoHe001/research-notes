@@ -1,19 +1,22 @@
 ---
-title: "Institutionalizing AI in Urban Planning: Discursive AI Opportunity
-  Structures in China"
+journal: Cities
+title: >-
+  Institutionalizing AI in Urban Planning: Discursive AI Opportunity Structures
+  in China
 authors:
   - Li, Z.
   - Lin, Y.
   - He, J.
   - Yang, C.
+authorship: co-authored
 year-month: 2026-07
 publication-type: Working paper
 status: Revised and Resubmitted
-journal: Cities
 research-line: Digital planning, platform governance, and networked power
-description: The article conceptualizes Discursive AI Opportunity Structure to
-  examine how artificial intelligence is framed, justified, and
-  institutionalized in China's national-level urban planning agendas.
+description: >-
+  The article conceptualizes Discursive AI Opportunity Structure to examine how
+  artificial intelligence is framed, justified, and institutionalized in China's
+  national-level urban planning agendas.
 tags:
   - working-paper
   - artificial-intelligence
@@ -23,6 +26,7 @@ tags:
   - china
   - governance
 show-in-tag-network: true
+feature-on-home: false
 ---
 **Authors:** Zhen Li, Yanliu Lin, Junyao He, and Chun Yang.  
 **Corresponding author:** Chun Yang, Hong Kong Baptist University.
