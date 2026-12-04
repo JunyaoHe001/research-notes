@@ -1,22 +1,27 @@
 ---
-title: "Social Media Influence on Citizen Power in Online Planning
-  Controversies: An Edge-based Social Network Analysis of Network Power"
+title: >-
+  Social Media Influence on Citizen Power in Online Planning Controversies: An
+  Edge-based Social Network Analysis of Network Power
 authors:
   - He, J.
   - Lin, Y.
   - Hooimeijer, P.
   - Monstadt, J.
+authorship: lead-authored
 year-month: 2026-06
 publication-type: Working paper
 status: Under Review
 research-line: Digital planning, platform governance, and networked power
-description: An edge based network approach to how power is distributed and
-  reproduced in online planning controversies.
+description: >-
+  An edge based network approach to how power is distributed and reproduced in
+  online planning controversies.
 tags:
   - working-paper
   - network-power
   - social-media
   - urban-planning
+show-in-tag-network: true
+feature-on-home: false
 ---
 ## Abstract
 
