@@ -1,6 +1,7 @@
 ---
 title: Selected Journal Reviewing
 year: 2026
+date: ""
 period: Since 2023
 activity-section: Editorial and Academic Service
 activity-type: Journal reviewing
@@ -10,22 +11,24 @@ journals:
   - npj Urban Sustainability
   - Computers, Environment and Urban Systems
   - Spatial Economic Analysis
-  - Applied Spatial Analysis and Policy
   - Cities
+  - Applied Spatial Analysis and Policy
   - Geoforum
+  - Digital Geography and Society
+  - Journal of Urban Management
+  - Humanities and Social Sciences Communications
   - SAGE Open
   - Scientific Reports
-  - Humanities and Social Sciences Communications
   - Computational and Mathematical Organization Theory
-  - Journal of Urban Management
 feature-on-home: false
-description: Selected peer-review service for journals in urban studies, spatial economics, regional science, sustainability, and computational social science.
+description: >-
+  Selected peer-review service for journals in urban studies, spatial economics,
+  regional science, sustainability, and computational social science.
 tags:
   - Academic service
   - Peer review
 show-in-tag-network: false
 ---
-
 Junyao He serves as a reviewer for journals spanning urban studies, spatial economics, regional science, sustainability, planning, and computational social science.
 
 ## Journal reviewing
