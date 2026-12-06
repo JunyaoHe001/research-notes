@@ -12,7 +12,7 @@ Current manuscripts and research in progress. Click any title for research tags 
 | --- | --- | --- |
 | 2026-11 | [Measuring Global AI Cooperation, Competition and Innovation through News Text: A Graph-based Approach](../working-papers/ai-regional-networks) | Finalizing |
 | 2026-11 | [The Other Side of the Donut: How Remote Work Reshapes Belgium’s Job-Home Network](../working-papers/one-shock-two-sides-remote-work-exposure-and-the-asymmetric-reshaping-of-inter-municipal-job-home-relations-in-belgium) | Ready for submission |
-| 2026-11 | [From provincial to national recognition: Intangible cultural heritage upgrading and sectoral employment in China](../working-papers/intangible-cultural-heritage-upgrading-sectoral-employment-china) | Finalizing |
+| 2026-11 | [Climbing the Heritage Ladder: Quasi-Experimental Evidence on Recognition Upgrades and Urban Employment in China](../working-papers/intangible-cultural-heritage-upgrading-sectoral-employment-china) | Ready for submission |
 | 2026-10 | [Teleworkability and the Evolution of Job-Home Networks after the COVID-19 Shock: Causal Evidence from the Netherlands](../working-papers/teleworkability-job-home-networks) | Revised and Resubmitted |
 | 2026-08 | [Moving, Staying, Returning: Global Mobility Networks and Individual Trajectories of Digital Nomads](../working-papers/digital-nomad-mobility) | Finalizing |
 | 2026-06 | [From Interaction Networks to Interpretive Samples: Networked Discourse Analysis for Digital Social Research](../working-papers/networked-discourse-analysis) | Under Review |

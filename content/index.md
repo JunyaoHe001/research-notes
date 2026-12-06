@@ -24,7 +24,7 @@ Junyao He's current research is organised around two connected programmes:
   - [Does Hybrid Work Decentralize Labor Markets? Evidence from Spain’s Job-Home Networks](./publications/does-hybrid-work-decentralize-labor-markets-evidence-from-spains-job-home-networks) (*Applied Spatial Analysis and Policy*, 2026).
   - [The Other Side of the Donut: How Remote Work Reshapes Belgium’s Job-Home Network](./working-papers/one-shock-two-sides-remote-work-exposure-and-the-asymmetric-reshaping-of-inter-municipal-job-home-relations-in-belgium) (Ready for submission).
   - [Measuring Global AI Cooperation, Competition and Innovation through News Text: A Graph-based Approach](./working-papers/ai-regional-networks) (Finalizing).
-  - [From provincial to national recognition: Intangible cultural heritage upgrading and sectoral employment in China](./working-papers/intangible-cultural-heritage-upgrading-sectoral-employment-china) (Finalizing).
+  - [Climbing the Heritage Ladder: Quasi-Experimental Evidence on Recognition Upgrades and Urban Employment in China](./working-papers/intangible-cultural-heritage-upgrading-sectoral-employment-china) (Ready for submission).
 
 - **Mobility and complex urban systems:** He treats cities and regions as interconnected systems shaped by residential relocation, migration, and employment connections. His research links mobility networks with individual trajectories to examine destination choice, demographic heterogeneity, and unequal access to urban opportunities. Agent-based modelling and spatial microsimulation support studies of regional adjustment to digital and green transitions, including how population composition relates to different development pathways.
 
