@@ -31,7 +31,7 @@ Junyao He's current research is organised around two connected programmes:
   Related work:
 
   - [Moving, Staying, Returning: Global Mobility Networks and Individual Trajectories of Digital Nomads](./working-papers/digital-nomad-mobility) (Finalizing).
-  - [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./publications/cognitive-composition-regional-trajectories) (*Applied Spatial Analysis and Policy*, Accepted).
+  - [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./publications/cognitive-composition-regional-trajectories) (*Applied Spatial Analysis and Policy*, 2026).
   - [MOBI-TWIN D3.4: The Effects of Spatial Mobility during Twin Transition on Regional Inequality and Sustainability in the Identified EU Regional Typologies](./publications/mobi-twin-d3-4-regional-inequality) (MOBI-TWIN D3.4 report, 2026).
 
 His established work on [digital planning, platform governance, and networked power](./research#digital-planning-platform-governance-and-networked-power) examines participation and inequality in urban governance.
@@ -48,8 +48,8 @@ See the [Research page](./research) for fuller descriptions, [Projects](./projec
 ## Recent highlights
 
 <!-- AUTO-GENERATED:HOME-HIGHLIGHTS:START -->
+- <span class="highlight-meta"><time class="highlight-date" datetime="2026-12">2026-12</time> · Journal article (2026, *Applied Spatial Analysis and Policy*)</span> [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./publications/cognitive-composition-regional-trajectories)
 - <span class="highlight-meta"><time class="highlight-date" datetime="2026-11-27">2026-11</time> · Online workshop presentation (*Journal of Economic Geography*)</span> [Measuring Global AI Cooperation, Competition and Innovation through News Text: A Graph-based Approach](./activities/joeg-2026-ai-special-issue-workshop)
-- <span class="highlight-meta"><time class="highlight-date" datetime="2026-11">2026-11</time> · Accepted journal article (2026, *Applied Spatial Analysis and Policy*)</span> [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](./publications/cognitive-composition-regional-trajectories)
 - <span class="highlight-meta"><time class="highlight-date" datetime="2026-11">2026-11</time> · Manuscript ready for submission</span> [The Other Side of the Donut: How Remote Work Reshapes Belgium’s Job-Home Network](./working-papers/one-shock-two-sides-remote-work-exposure-and-the-asymmetric-reshaping-of-inter-municipal-job-home-relations-in-belgium)
 - <span class="highlight-meta"><time class="highlight-date" datetime="2026-11">2026-11</time> · Finalizing manuscript (Abstract accepted)</span> [Measuring Global AI Cooperation, Competition and Innovation through News Text: A Graph-based Approach](./working-papers/ai-regional-networks)
 - <span class="highlight-meta"><time class="highlight-date" datetime="2026-10">2026-10</time> · Journal article (2026, *Applied Spatial Analysis and Policy*)</span> [Does Hybrid Work Decentralize Labor Markets? Evidence from Spain’s Job-Home Networks](./publications/does-hybrid-work-decentralize-labor-markets-evidence-from-spains-job-home-networks)

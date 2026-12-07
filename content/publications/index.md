@@ -22,8 +22,8 @@ Peer-reviewed journal articles, book chapters, thesis, and research deliverables
 
 | Year–Month | Title | Journal / Publisher |
 | --- | --- | --- |
+| 2026-12 | [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](../publications/cognitive-composition-regional-trajectories) | Applied Spatial Analysis and Policy |
 | 2026-10 | [Urban greening and public safety across day and night: A street-view and AI-based assessment of spatial safety context](../publications/urban-greening-public-safety-day-night) | Sustainable Cities and Society |
-| 2026-06 | [Beyond structural explanations: Cognitive composition and regional trajectories under the green and digital transitions](../publications/cognitive-composition-regional-trajectories) | Applied Spatial Analysis and Policy |
 | 2026-05 | [Gaining Discursive Power through Framing: Citizens' Strategic Use of Social Media in Collaborative Planning](../publications/gaining-discursive-power-framing) | Routledge |
 | 2026-04 | [MOBI-TWIN D3.1: Methodological Report Describing the MOBI-TWIN Model](../publications/mobi-twin-d3-1-model) | MOBI-TWIN |
 | 2026-03 | [3D Walking Network Shapes Social Cohesion of the Elderly in Aging Communities: Evidence from Nanjing, China](../publications/3d-walking-network-social-cohesion) | Frontiers of Architectural Research |
