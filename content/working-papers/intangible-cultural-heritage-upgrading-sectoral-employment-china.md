@@ -10,7 +10,7 @@ authors:
 authorship: lead-authored
 year-month: 2026-11
 publication-type: Working paper
-status: Ready for submission
+status: Under Review
 research-line: Heritage policy, local development, and sectoral employment
 description: >-
   Examines intangible cultural heritage recognition and urban employment in
