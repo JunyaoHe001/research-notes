@@ -41,7 +41,6 @@ Related work:
 - [Social Media Influence on Collaborative Planning: Framing Strategies in Online Public Participation](./publications/social-media-framing-collaborative-planning) (*Planning Practice & Research*, 2026).
 - [Informal Participation in Digital Planning: How Can Third Parties Use Social Media to Shift Power Relations in Planning?](./publications/informal-participation-digital-planning) (*Computers, Environment and Urban Systems*, 2024).
 - [Measuring Social Network Influence on Power Relations in Collaborative Planning: A Case Study of Beijing City, China](./publications/measuring-social-network-influence) (*Cities*, 2024).
-- [Social Media Influence on Citizen Power in Online Planning Controversies: An Edge-based Social Network Analysis of Network Power](./working-papers/edge-based-network-power) (Under Review).
 
 See the [Research page](./research) for fuller descriptions, [Projects](./projects/) for principal doctoral and postdoctoral projects, [Publications](./publications/) for published work, [Working Papers](./working-papers/) for current manuscripts, [Activities](./activities/) for editorial service, academic service, blogs, talks, and conferences, and [Teaching](./teaching/) for courses and supervision.
 

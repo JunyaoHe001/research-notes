@@ -7,7 +7,7 @@ authors:
   - Riemens, R.
 year-month: 2026-06
 publication-type: Working paper
-status: In Preparation
+status: Under Review
 research-line: Digital planning, platform governance, and networked power
 description: This commentary introduces Discursive Algorithmic Opportunity Structure as a conceptual framework for examining how urban AI becomes normalized, contested, and institutionalized through policy narratives and governance discourse.
 tags:

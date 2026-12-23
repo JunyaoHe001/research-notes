@@ -10,7 +10,7 @@ authors:
 authorship: lead-authored
 year-month: 2026-06
 publication-type: Working paper
-status: Under Review
+status: Revised and Resubmitted
 research-line: Digital methods, networked discourse, and computational social science
 description: >-
   A framework integrating network analysis and discourse analysis to study

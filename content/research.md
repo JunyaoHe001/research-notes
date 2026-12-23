@@ -54,7 +54,7 @@ AI and digital transformation are reshaping regional economies. Junyao He is dev
 
 - [Measuring Global AI Cooperation, Competition and Innovation through News Text: A Graph-based Approach](./working-papers/ai-regional-networks) (Finalizing)
 - [Institutionalizing AI in Urban Planning: Discursive AI Opportunity Structures in China](./working-papers/institutionalizing-ai-urban-planning) (Revised and Resubmitted)
-- [Toward a Discursive Algorithmic Opportunity Structure Framework: Governing Urban AI in Europe](./working-papers/discursive-algorithmic-opportunity-europe) (In Preparation)
+- [Toward a Discursive Algorithmic Opportunity Structure Framework: Governing Urban AI in Europe](./working-papers/discursive-algorithmic-opportunity-europe) (Under Review)
 
 ## Digital planning, platform governance, and networked power
 
@@ -67,7 +67,6 @@ Digital platforms have become important arenas for planning participation, contr
 - [Social Media Influence on Collaborative Planning: Framing Strategies in Online Public Participation](./publications/social-media-framing-collaborative-planning) (*Planning Practice & Research*, 2026)
 - [Informal Participation in Digital Planning: How Can Third Parties Use Social Media to Shift Power Relations in Planning?](./publications/informal-participation-digital-planning) (*Computers, Environment and Urban Systems*, 2024)
 - [Measuring Social Network Influence on Power Relations in Collaborative Planning: A Case Study of Beijing City, China](./publications/measuring-social-network-influence) (*Cities*, 2024)
-- [Social Media Influence on Citizen Power in Online Planning Controversies: An Edge-based Social Network Analysis of Network Power](./working-papers/edge-based-network-power) (Under Review)
 - [When Projects Meet Platforms: Aestheticizing Industrial Heritage for Tourism in Urban China](./working-papers/when-projects-meet-platforms-aestheticizing-industrial-heritage-for-tourism-in-urban-china) (Under Review)
 
 
@@ -82,7 +81,7 @@ His MOBI-TWIN work combines agent-based modelling and spatial microsimulation. O
 **Representative work**
 
 - [MOBI-TWIN D3.1: Methodological Report Describing the MOBI-TWIN Model](./publications/mobi-twin-d3-1-model) (Methodological report, 2026)
-- [From Interaction Networks to Interpretive Samples: Networked Discourse Analysis for Digital Social Research](./working-papers/networked-discourse-analysis) (Under Review)
+- [From Interaction Networks to Interpretive Samples: Networked Discourse Analysis for Digital Social Research](./working-papers/networked-discourse-analysis) (Revised and Resubmitted)
 - [3D Walking Network Shapes Social Cohesion of the Elderly in Aging Communities: Evidence from Nanjing, China](./publications/3d-walking-network-social-cohesion) (*Frontiers of Architectural Research*, 2026)
 - [Urban greening and public safety across day and night: A street-view and AI-based assessment of spatial safety context](./publications/urban-greening-public-safety-day-night) (*Sustainable Cities and Society*, 2026)
 
