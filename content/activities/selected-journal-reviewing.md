@@ -20,6 +20,8 @@ journals:
   - Scientific Reports
   - Computational and Mathematical Organization Theory
   - Digital Geography and Society
+  - Global Challenges & Regional Science
+  - Socio-Economic Planning Sciences
 feature-on-home: false
 description: >-
   Selected peer-review service for journals in urban studies, spatial economics,
@@ -42,6 +44,9 @@ Junyao He serves as a reviewer for journals spanning urban studies, spatial econ
 | 2026 | *Cities* | Elsevier |
 | 2026 | *Geoforum* | Elsevier |
 | 2026 | *SAGE Open* | SAGE |
+| 2026 | *Digital Geography and Society* | Elsevier |
+| 2026 | *Global Challenges & Regional Science* | Elsevier |
+| 2026 | *Socio-Economic Planning Sciences* | Elsevier |
 | 2025 | *Scientific Reports* | Springer Nature |
 | 2024 | *Humanities and Social Sciences Communications* | Springer Nature |
 | 2024 | *Computational and Mathematical Organization Theory* | Springer Nature |
